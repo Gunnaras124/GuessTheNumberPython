@@ -1,3 +1,6 @@
+
+<img width="594" height="475" alt="Screenshot 2026-01-14 185710" src="https://github.com/user-attachments/assets/8d9ca551-96eb-4c91-9e93-a0eb4cf99bd8" />
+
 🎲 Guess The Number
 
 Because computers love knowing things you don’t.
